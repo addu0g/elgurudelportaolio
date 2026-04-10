@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Política de Privacidad - El Gurú del Portafolio</title>
+        <style>
+            :root {
+                --text-color: #374151;
+                --heading-color: #111827;
+                --bg-color: #f3f4f6;
+                --container-bg: #ffffff;
+                --border-color: #e5e7eb;
+                --link-color: #2563eb;
+            }
+            
+            body {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+                line-height: 1.6;
+                color: var(--text-color);
+                background-color: var(--bg-color);
+                margin: 0;
+                padding: 2rem 1rem;
+            }
+            
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+                background-color: var(--container-bg);
+                padding: 3rem 4rem;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+                border: 1px solid var(--border-color);
+            }
+            
+            h1, h2 {
+                color: var(--heading-color);
+                line-height: 1.3;
+            }
+            
+            h1 {
+                font-size: 2.25rem;
+                border-bottom: 2px solid var(--border-color);
+                padding-bottom: 1rem;
+                margin-top: 0;
+                margin-bottom: 0.5rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+                margin-top: 2.5rem;
+                margin-bottom: 1rem;
+            }
+            
+            p {
+                margin-top: 0;
+                margin-bottom: 1.25rem;
+            }
+            
+            ul, ol {
+                margin-top: 0;
+                margin-bottom: 1.5rem;
+                padding-left: 2rem;
+            }
+            
+            li {
+                margin-bottom: 0.5rem;
+            }
+            
+            a {
+                color: var(--link-color);
+                text-decoration: none;
+            }
+            
+            a:hover {
+                text-decoration: underline;
+            }
+            
+            .last-updated {
+                font-style: italic;
+                color: #6b7280;
+                margin-bottom: 2rem;
+                font-size: 0.95rem;
+            }
+            
+            strong {
+                color: var(--heading-color);
+            }
+            
+            @media (max-width: 640px) {
+                .container {
+                    padding: 2rem 1.5rem;
+                }
+                h1 {
+                    font-size: 1.75rem;
+                }
+                body {
+                    padding: 1rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Política de Privacidad de El Gurú del Portafolio</h1>
+            <p class="last-updated">Última actualización: 9 de Abril de 2026</p>
+            
+            <p>La presente Política de Privacidad describe cómo Jose Edgar Gomez Elizalde (en adelante, "Nosotros", "Nuestro" o "el Desarrollador") gestiona la información cuando usted utiliza la aplicación móvil El Gurú del Portafolio (en adelante, "la Aplicación").</p>
+            
+            <p>Nuestro compromiso fundamental es la protección de su privacidad. Por ello, la Aplicación ha sido construida bajo una arquitectura <strong>Local-First</strong>. No recopilamos, no almacenamos en nuestros servidores, no vendemos y no compartimos sus datos financieros ni personales con terceros.</p>
+            
+            <h2>1. Recopilación y Almacenamiento de Datos (Arquitectura Local)</h2>
+            <p>Toda la información que usted introduce en la Aplicación, incluyendo pero no limitándose a:</p>
+            <ul>
+                <li>Datos de su portafolio de inversión (tickers, montos, precios).</li>
+                <li>Claves de acceso a interfaces de programación (API Keys).</li>
+                <li>Configuraciones de riesgo y notas personales.</li>
+            </ul>
+            <p>Se almacena <strong>única y exclusivamente de forma local en la memoria de su dispositivo móvil</strong>. Nosotros no tenemos acceso a bases de datos en la nube, ni mecanismos de telemetría que extraigan su información financiera o su identidad hacia servidores de nuestra propiedad.</p>
+            
+            <h2>2. Uso de Proveedores de Inteligencia Artificial (Terceros)</h2>
+            <p>La Aplicación ofrece la funcionalidad de auditar su portafolio conectándose a modelos de Inteligencia Artificial (IA) externos mediante el modelo Bring Your Own Key (BYOK).</p>
+            <p>Si usted decide utilizar esta función e introduce su propia clave (API Key) de proveedores como Google (Gemini):</p>
+            <ul>
+                <li>La Aplicación establecerá una conexión directa y encriptada entre su dispositivo y los servidores del proveedor seleccionado.</li>
+                <li>Los datos de su portafolio estrictamente necesarios para el análisis serán enviados a dicho proveedor.</li>
+                <li>Nosotros <strong>no interceptamos, guardamos ni hacemos eco</strong> de esta comunicación.</li>
+                <li>El tratamiento de los datos enviados a la IA estará sujeto exclusivamente a las Políticas de Privacidad y Términos de Servicio del proveedor que usted haya seleccionado (Google LLC).</li>
+            </ul>
+            
+            <h2>3. Permisos del Dispositivo</h2>
+            <p>Para funcionar correctamente, la Aplicación requiere los siguientes permisos locales en su dispositivo:</p>
+            <ul>
+                <li><strong>Acceso a Internet:</strong> Únicamente necesario para realizar las consultas a la IA que usted solicite y para actualizar la información pública del mercado.</li>
+                <li><strong>Almacenamiento de Archivos (Leer/Escribir):</strong> Requerido exclusivamente para la generación, guardado y lectura de los Reportes Financieros dentro de su dispositivo.</li>
+            </ul>
+            
+            <h2>4. Retención y Eliminación de Datos</h2>
+            <p>Dado que los datos residen en su dispositivo, usted tiene el control total y absoluto sobre los mismos. Para ejercer su derecho a la eliminación de datos (Derecho al Olvido), simplemente debe:</p>
+            <ol>
+                <li>Borrar los datos desde la sección de configuración de la Aplicación (si aplica).</li>
+                <li>O bien, desinstalar la Aplicación de su dispositivo móvil. Esto eliminará permanentemente la base de datos local asociada a la misma.</li>
+            </ol>
+            
+            <h2>5. Seguridad</h2>
+            <p>Aunque los datos no se envían a nuestros servidores, la Aplicación utiliza los mecanismos de almacenamiento seguro nativos de su sistema operativo (como SecureStorage o Keystore) para proteger información sensible, como sus API Keys, frente a accesos no autorizados dentro del mismo dispositivo.</p>
+            
+            <h2>6. Privacidad Infantil</h2>
+            <p>La Aplicación está diseñada como una herramienta financiera y no está dirigida a menores de 13 años (o la edad mínima legal en su jurisdicción). No recopilamos a sabiendas información personal de menores. Si un usuario es menor de edad, debe desinstalar la aplicación inmediatamente.</p>
+            
+            <h2>7. Cambios en la Política de Privacidad</h2>
+            <p>Nos reservamos el derecho de actualizar esta Política de Privacidad para reflejar cambios en nuestras prácticas o requisitos legales. Le notificaremos cualquier cambio material mediante una alerta dentro de la Aplicación. El uso continuado de la Aplicación tras dichas modificaciones constituirá su aceptación de los nuevos términos.</p>
+            
+            <h2>8. Contacto</h2>
+            <p>Si tiene alguna duda, pregunta o inquietud respecto a esta Política de Privacidad o el funcionamiento de la Aplicación, puede ponerse en contacto con nosotros a través de:</p>
+            <ul>
+                <li><strong>Correo electrónico:</strong> <a href="mailto:edgar.gomez.elizalde@hotmail.com">edgar.gomez.elizalde@hotmail.com</a></li>
+                <li><strong>Sitio web:</strong> <a href="#">[Enlace a tu web o perfil, opcional]</a></li>
+            </ul>
+        </div>
+    </body>
+</html>
